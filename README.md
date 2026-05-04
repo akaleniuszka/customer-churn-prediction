@@ -1,39 +1,71 @@
 # Customer Churn Prediction
 
 ## Overview
-This project focuses on predicting customer churn using machine learning techniques to identify customers at risk of leaving a company.
+This project analyzes customer churn behavior and builds machine learning models to identify customers at risk of leaving.
 
-The goal is to support retention strategies by analyzing customer behavior, identifying churn patterns, and building predictive models.
+The goal is to support customer retention strategies through exploratory analysis, predictive modeling, and business-oriented insights.
 
 ---
 
 ## Business Problem
-Customer churn directly affects revenue, customer lifetime value, and growth.
+Customer churn directly impacts revenue, customer lifetime value, and growth.
 
-Companies need to identify high-risk customers early in order to:
-
-- Improve retention strategies
+Companies need to detect high-risk customers early in order to:
 - Reduce revenue loss
-- Prioritize customer success efforts
-- Support data-driven marketing campaigns
-
----
-
-## Objectives
-- Analyze customer behavior and churn patterns
-- Identify key factors associated with churn
-- Build machine learning models to predict churn risk
-- Evaluate model performance
-- Translate results into business insights
+- Improve customer retention
+- Prioritize customer success actions
+- Support targeted marketing campaigns
 
 ---
 
 ## Dataset
-This project will use a customer churn dataset containing demographic, account, service usage, contract, and billing information.
+This project uses a Telco Customer Churn dataset containing customer demographics, service usage, billing information, contract type, and churn status.
 
 Target variable:
-
 - `Churn`
+
+---
+
+## Exploratory Analysis
+
+### Customer Churn Distribution
+![Churn Distribution](images/churn_distribution.png)
+
+### Churn Rate by Contract Type
+![Churn by Contract](images/churn_by_contract.png)
+
+Initial analysis suggests that churn behavior varies across customer segments, especially by contract type, tenure, and monthly charges.
+
+---
+
+## Machine Learning Model
+
+Two models were tested:
+- Logistic Regression
+- Random Forest Classifier
+
+The Random Forest model achieved a ROC AUC of approximately **0.82**, showing solid predictive capability for identifying churn risk.
+
+### Random Forest ROC Curve
+![Random Forest ROC Curve](images/random_forest_roc_curve.png)
+
+---
+
+## Key Insights
+- Month-to-month contract customers show higher churn risk.
+- Customers with lower tenure tend to churn more frequently.
+- Monthly charges appear to be associated with churn behavior.
+- Predictive models can help prioritize retention campaigns.
+
+---
+
+## Business Impact
+This project can support:
+- Customer retention campaigns
+- Churn risk scoring
+- Customer success prioritization
+- Revenue protection initiatives
+- Data-driven marketing segmentation
 
 ---
 
@@ -51,39 +83,23 @@ Target variable:
 
 ```text
 customer-churn-prediction/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── data/
-│   ├── raw/
-│   └── processed/
 ├── notebooks/
-├── src/
+├── data/
 ├── sql/
 ├── images/
-└── docs/
+├── README.md
+└── requirements.txt
 ```
 
 ---
 
-## Planned Workflow
+## Next Steps
 
-1. Load and inspect customer data
-2. Clean and prepare the dataset
-3. Explore churn patterns
-4. Encode categorical variables
-5. Train baseline machine learning models
-6. Evaluate model performance
-7. Generate business insights
-
----
-
-## Expected Outputs
-
-- Exploratory analysis of churn behavior
-- Churn prediction model
-- Model performance metrics
-- Business recommendations for customer retention
+- Add feature importance analysis
+- Tune model hyperparameters
+- Build churn risk scoring output
+- Create Power BI dashboard
+- Deploy model as a simple API or batch scoring pipeline
 
 ---
 
