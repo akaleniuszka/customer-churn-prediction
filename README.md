@@ -64,6 +64,8 @@ customer-churn-prediction/
 └── docs/
 ```
 
+---
+
 ## Planned Workflow
 
 1. Load and inspect customer data
